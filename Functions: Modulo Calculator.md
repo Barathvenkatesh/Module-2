@@ -12,8 +12,27 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```
+def result(a, b):
+    m = a % b
+    print("Modulo of", a, "and", b, "is:", m)
+    return m
+
+x = int(input("Enter the first number: "))
+y = int(input("Enter the second number: "))
+result(x, y)
+
+
+
+```
 
 ## Output
+```
+Enter the first number: 17
+Enter the second number: 5
+Modulo of 17 and 5 is: 2
 
+
+```
 ## Result
+The program defined a function result() that accepts two values and computes their modulo using the % operator. For the inputs 17 and 5, the output was 2, so the program was executed successfully.
